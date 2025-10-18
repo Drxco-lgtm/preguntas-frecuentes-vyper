@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Preguntas Frecuentes - VYPER TEAM</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    
+    <!-- ESTILOS CSS DENTRO DEL HTML PARA QUE FUNCIONE 100% -->
+    <style>
+        /* --- PALETA DE COLORES Y ESTILOS BASE --- */
+        :root {
+            --card-bg-color: #1a1a2e;
+            --primary-color: #7b2ff7;
+            --secondary-color: #9d4edd;
+            --text-color: #e0e0e0;
+            --heading-color: #ffffff;
+            --border-color: #2a2a3e;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', 'Arial', sans-serif;
+            /* --- FONDO MORADO OSCURO FIJO --- */
+            background-color: #120820; /* Un morado oscuro y profundo, casi negro */
+            color: var(--text-color);
+            line-height: 1.6;
+            min-height: 100vh;
+            position: relative;
+        }
+
+        /* --- ESTA ES LA MAGIA DEL FONDO ESTILO 9Z --- */
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            height: 100%;
+            width: 100%;
+            z-index: -1;
+            
+            /* 1. El degradado morado complejo */
+            background: linear-gradient(
+                to bottom,
+                #0f0f1a 0%,
+                #1a0f2e 40%,
+                #2d1b4e 70%,
+                #0f0f1a 100%
+            );
+
+            /* 2. La textura de ruido superpuesta */
+            background-image: 
+                url(https://www.transparenttextures.com/patterns/crissxcross.png),
+                linear-gradient(
+                    to bottom,
+                    #0f0f1a 0%,
+                    #1a0f2e 40%,
+                    #2d1b4e 70%,
+                    #0f0f1a 100%
+                );
+            background-blend-mode: overlay;
+            opacity: 0.5;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .content-wrapper {
+            position: relative;
+            z-index: 1;
+        }
+
+        /* --- CONTENIDO PRINCIPAL DE FAQ --- */
+        .faq-main {
+            padding: 60px 0;
+        }
+
+        .faq-main h1 {
+            text-align: center;
+            color: var(--heading-color);
+            font-size: 2.5rem;
+            margin-bottom: 40px;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+        }
+
+        /* --- ACORDEÓN --- */
+        .faq-section {
+            margin-bottom: 15px;
+            border-radius: 5px;
+            overflow: hidden;
+        }
+
+        .accordion {
+            background-color: var(--card-bg-color);
+            color: var(--heading-color);
+            cursor: pointer;
+            padding: 18px 20px;
+            width: 100%;
+            text-align: left;
+            border: 1px solid var(--border-color);
+            outline: none;
+            font-size: 1.1rem;
+            font-weight: bold;
+            transition: background-color 0.3s ease;
+        }
+
+        .accordion:hover {
+            background-color: #252542;
+        }
+
+        .accordion.active {
+            background-color: var(--primary-color);
+            color: #0d0d15;
+        }
+
+        .panel {
+            padding: 0 20px;
+            background-color: #1f1f33;
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease-out;
+        }
+
+        .faq-item {
+            padding: 20px 0;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .faq-item:last-child {
+            border-bottom: none;
+        }
+
+        .faq-item h4 {
+            color: var(--secondary-color);
+            margin-bottom: 10px;
+        }
+
+        .faq-item p {
+            color: var(--text-color);
+        }
+
+        .faq-item a {
+            color: var(--primary-color);
+            text-decoration: none;
+        }
+
+        .faq-item a:hover {
+            text-decoration: underline;
+        }
+
+        /* --- FOOTER --- */
+        .main-footer {
+            background-color: rgba(26, 26, 46, 0.8);
+            backdrop-filter: blur(5px);
+            border-top: 1px solid var(--border-color);
+            padding: 30px 0;
+            text-align: center;
+            margin-top: 60px;
+        }
+
+        .main-footer .container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .social-links a {
+            color: var(--text-color);
+            font-size: 1.5rem;
+            margin: 0 10px;
+            transition: color 0.3s ease;
+        }
+
+        .social-links a:hover {
+            color: var(--primary-color);
+        }
+    </style>
+</head>
+<body>
+
+    <main class="faq-main content-wrapper">
+        <div class="container">
+            <h1>Preguntas Frecuentes</h1>
+            
+            <div class="faq-section">
+                <button class="accordion">🟣 Reclutamiento</button>
+                <div class="panel">
+                    <div class="faq-item">
+                        <h4>¿Cómo puedo unirme a VYPER TEAM?</h4>
+                        <p>Puedes postular en la sección Reclutamiento, llenando el formulario con tus datos y experiencia. Nuestro equipo revisará tu solicitud y te contactará por correo o Discord si avanzas al siguiente paso.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h4>¿Cuánto tarda la respuesta a una postulación?</h4>
+                        <p>Las respuestas pueden tardar entre 3 y 7 días hábiles, dependiendo del número de solicitudes activas.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-section">
+                <button class="accordion">🟣 Cuenta y acceso</button>
+                <div class="panel">
+                    <div class="faq-item">
+                        <h4>No puedo enviar mi postulación, ¿qué hago?</h4>
+                        <p>Verifica que todos los campos estén completos y que tu conexión sea estable. Si el error continúa, escríbenos a <a href="mailto:vyperteam0@gmail.com">vyperteam0@gmail.com</a> o abre un ticket en nuestro Discord.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-section">
+                <button class="accordion">🟣 Comunidad y roles</button>
+                <div class="panel">
+                    <div class="faq-item">
+                        <h4>¿Qué tipos de roles existen dentro de VYPER TEAM?</h4>
+                        <p>Contamos con equipos Competitivos, Staff, Creadores de contenido y Comunidad. Cada uno tiene funciones y responsabilidades distintas dentro del proyecto.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h4>¿Puedo colaborar aunque no sea jugador profesional?</h4>
+                        <p>Sí. Buscamos personas con habilidades en edición, diseño, redes sociales, moderación, desarrollo web, marketing y más.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-section">
+                <button class="accordion">🟣 Eventos y torneos</button>
+                <div class="panel">
+                    <div class="faq-item">
+                        <h4>¿Cómo puedo participar en los torneos?</h4>
+                        <p>Anunciamos todos los torneos y eventos en nuestro Discord y redes oficiales. Ahí podrás ver fechas, reglas e inscripciones.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h4>¿Los torneos tienen costo de entrada?</h4>
+                        <p>Depende del evento. Algunos son gratuitos y otros requieren inscripción con costo simbólico.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container">
+            <p>&copy; 2025 VYPER TEAM. Todos los derechos reservados.</p>
+            <div class="social-links">
+                <a href="https://x.com/VYPERTEAM_X?t=DUYJ16vAASrjkIJkPAQzBA&s=09" target="_blank"><i class="fab fa-x-twitter"></i></a>
+                <a href="https://discord.gg/vyper-team-963590130604572723" target="_blank"><i class="fab fa-discord"></i></a>
+                <a href="https://www.tiktok.com/@vyp.rey?_t=ZS-90VGkjh0Bkr&_r=1" target="_blank"><i class="fab fa-tiktok"></i></a>
+                <a href="https://www.instagram.com/vyperteam.oficial?igsh=dGpyNnVseXZ6aWZy" target="_blank"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const accordions = document.getElementsByClassName("accordion");
+
+            for (let i = 0; i < accordions.length; i++) {
+                accordions[i].addEventListener("click", function() {
+                    this.classList.toggle("active");
+                    const panel = this.nextElementSibling;
+                    if (panel.style.maxHeight) {
+                        panel.style.maxHeight = null;
+                    } else {
+                        panel.style.maxHeight = panel.scrollHeight + "px";
+                    }
+                });
+            }
+        });
+    </script>
+</body>
+</html>
